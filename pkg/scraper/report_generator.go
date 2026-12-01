@@ -65,7 +65,7 @@ func GenerateSteamCuratorReport(game *models.Game) string {
 			game.NativeReports.NotWorkingCount)
 	}
 
-	return fmt.Sprintf("Game: %s\nTotal ProtonDB Community Reports: %d, you can help expanding this by submitting your own report on ProtonDB \nVerdicts: %d Yes, %d No%s \nProtonDB Rating: \nLast Updated: %s",
+	return fmt.Sprintf("Game: %s\nTotal ProtonDB Community Reports: %d \nVerdicts: %d Yes, %d No%s \nProtonDB Rating: \nLast Updated: %s \nYou can help expand this by submitting your own report on ProtonDB",
 		game.Title,
 		game.TotalReports,
 		game.VerdictDistribution["yes"],
@@ -78,7 +78,7 @@ func GenerateEmptyReportMessage(gameID string) string {
 	now := time.Now()
 	dateStr := now.Format("Jan 2, 2006")
 	return fmt.Sprintf("No Reports found for game ID %s in this month's archive. Double check if the game ID is correct or if the game has reports in the archive.\n"+
-		"Please consider making a detailed report on ProtonDB.com if you own this game "+
+		"\n\nPlease consider making a detailed report on ProtonDB.com if you own this game "+
 		"and have tested it on Linux to help the community and get an accurate report next month \n"+
 		"Last Updated: %s", gameID, dateStr)
 }

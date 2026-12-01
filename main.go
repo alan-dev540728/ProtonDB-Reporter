@@ -32,10 +32,6 @@ fix paths
 make permanent fix to choose normal or curator report and db export
 add dynamic monthDay format to tar.gz
 
-update reports to move "you can expand" to the end of the report instead of start
-update reports to add extra new lines between sentences for easy copy paste
-
-
 change downloads location to protondb/downloads
 change output to reports so for game specific reviews reports/curator_report reports/full_report reports/something.csv
 */
