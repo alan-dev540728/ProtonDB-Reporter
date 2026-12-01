@@ -225,7 +225,7 @@ func normalizeReportForDatabase(report map[string]any) ([]any, error) {
 	}, nil
 }
 
-// TODO Add documentation
+// Check json_parser.go resolveVariant function for protonVersion and Variants structure
 func resolveProtonVersion(responses map[string]any, variant string, customProtonVersion string) string {
 	switch variant {
 	case "older":
