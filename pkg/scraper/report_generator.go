@@ -65,7 +65,7 @@ func GenerateSteamCuratorReport(game *models.Game) string {
 			game.NativeReports.NotWorkingCount)
 	}
 
-	return fmt.Sprintf("Game: %s\nTotal ProtonDB Community Reports: %d \nVerdicts: %d Yes, %d No%s \nProtonDB Rating: \nLast Updated: %s \nYou can help expand this by submitting your own report on ProtonDB",
+	return fmt.Sprintf("Game: %s\n\nTotal ProtonDB Community Reports: %d \nVerdicts: %d Yes, %d No%s \nProtonDB Rating: \nLast Updated: %s \nYou can help expand this by submitting your own report on ProtonDB",
 		game.Title,
 		game.TotalReports,
 		game.VerdictDistribution["yes"],
